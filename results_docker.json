@@ -1,0 +1,540 @@
+{
+  "Q1": {
+    "name": "Top Revenue Product Categories",
+    "elapsed_ms": 1077.96,
+    "row_count": 10,
+    "results": [
+      {
+        "total_orders": 33515,
+        "category": "Electronics",
+        "sub_category": "Cameras",
+        "total_revenue": 23441483.02,
+        "total_profit": 9377728.63,
+        "avg_profit_margin": 39.56,
+        "avg_discount": 8.51,
+        "avg_unit_price": 255.78
+      },
+      {
+        "total_orders": 33340,
+        "category": "Electronics",
+        "sub_category": "Audio",
+        "total_revenue": 23407767.85,
+        "total_profit": 9322618.11,
+        "avg_profit_margin": 39.4,
+        "avg_discount": 8.53,
+        "avg_unit_price": 255.39
+      },
+      {
+        "total_orders": 33265,
+        "category": "Electronics",
+        "sub_category": "Smartphones",
+        "total_revenue": 23295979.48,
+        "total_profit": 9304345.36,
+        "avg_profit_margin": 39.53,
+        "avg_discount": 8.45,
+        "avg_unit_price": 255.43
+      },
+      {
+        "total_orders": 33373,
+        "category": "Electronics",
+        "sub_category": "Tablets",
+        "total_revenue": 23265025.9,
+        "total_profit": 9306900.88,
+        "avg_profit_margin": 39.54,
+        "avg_discount": 8.52,
+        "avg_unit_price": 255.04
+      },
+      {
+        "total_orders": 33294,
+        "category": "Electronics",
+        "sub_category": "Accessories",
+        "total_revenue": 23252088.78,
+        "total_profit": 9250772.15,
+        "avg_profit_margin": 39.32,
+        "avg_discount": 8.53,
+        "avg_unit_price": 254.83
+      },
+      {
+        "total_orders": 33232,
+        "category": "Electronics",
+        "sub_category": "Laptops",
+        "total_revenue": 23203641.91,
+        "total_profit": 9282371.4,
+        "avg_profit_margin": 39.58,
+        "avg_discount": 8.52,
+        "avg_unit_price": 254.91
+      },
+      {
+        "total_orders": 50483,
+        "category": "Sports",
+        "sub_category": "Accessories",
+        "total_revenue": 18361065.68,
+        "total_profit": 7339173.66,
+        "avg_profit_margin": 39.49,
+        "avg_discount": 8.44,
+        "avg_unit_price": 132.25
+      },
+      {
+        "total_orders": 50141,
+        "category": "Sports",
+        "sub_category": "Gym Equipment",
+        "total_revenue": 18233382.23,
+        "total_profit": 7288480.13,
+        "avg_profit_margin": 39.54,
+        "avg_discount": 8.52,
+        "avg_unit_price": 132.44
+      },
+      {
+        "total_orders": 49957,
+        "category": "Sports",
+        "sub_category": "Sports Wear",
+        "total_revenue": 18169345.88,
+        "total_profit": 7253311.66,
+        "avg_profit_margin": 39.47,
+        "avg_discount": 8.5,
+        "avg_unit_price": 132.43
+      },
+      {
+        "total_orders": 49816,
+        "category": "Sports",
+        "sub_category": "Outdoor",
+        "total_revenue": 18153677.06,
+        "total_profit": 7239992.84,
+        "avg_profit_margin": 39.43,
+        "avg_discount": 8.49,
+        "avg_unit_price": 132.79
+      }
+    ]
+  },
+  "Q2": {
+    "name": "Most Profitable Countries",
+    "elapsed_ms": 797.31,
+    "row_count": 10,
+    "results": [
+      {
+        "total_orders": 100548,
+        "country": "Netherlands",
+        "total_profit": 16195566.73,
+        "total_revenue": 40545046.49,
+        "avg_profit_margin": 39.47,
+        "avg_order_value": 403.24
+      },
+      {
+        "total_orders": 99761,
+        "country": "Italy",
+        "total_profit": 16153075.45,
+        "total_revenue": 40476034.0,
+        "avg_profit_margin": 39.44,
+        "avg_order_value": 405.73
+      },
+      {
+        "total_orders": 100357,
+        "country": "Belgium",
+        "total_profit": 16142459.27,
+        "total_revenue": 40416679.92,
+        "avg_profit_margin": 39.51,
+        "avg_order_value": 402.73
+      },
+      {
+        "total_orders": 100041,
+        "country": "Spain",
+        "total_profit": 16110442.29,
+        "total_revenue": 40377289.51,
+        "avg_profit_margin": 39.44,
+        "avg_order_value": 403.61
+      },
+      {
+        "total_orders": 100064,
+        "country": "United Kingdom",
+        "total_profit": 16097071.63,
+        "total_revenue": 40340497.42,
+        "avg_profit_margin": 39.47,
+        "avg_order_value": 403.15
+      },
+      {
+        "total_orders": 99742,
+        "country": "United States",
+        "total_profit": 16085168.69,
+        "total_revenue": 40236698.6,
+        "avg_profit_margin": 39.52,
+        "avg_order_value": 403.41
+      },
+      {
+        "total_orders": 100147,
+        "country": "France",
+        "total_profit": 16066023.33,
+        "total_revenue": 40230415.6,
+        "avg_profit_margin": 39.48,
+        "avg_order_value": 401.71
+      },
+      {
+        "total_orders": 99774,
+        "country": "Australia",
+        "total_profit": 16065476.83,
+        "total_revenue": 40331338.92,
+        "avg_profit_margin": 39.43,
+        "avg_order_value": 404.23
+      },
+      {
+        "total_orders": 100023,
+        "country": "Canada",
+        "total_profit": 16041071.68,
+        "total_revenue": 40202793.18,
+        "avg_profit_margin": 39.44,
+        "avg_order_value": 401.94
+      },
+      {
+        "total_orders": 99666,
+        "country": "Germany",
+        "total_profit": 15990456.98,
+        "total_revenue": 40129063.36,
+        "avg_profit_margin": 39.46,
+        "avg_order_value": 402.64
+      }
+    ]
+  },
+  "Q3": {
+    "name": "Monthly Revenue Trend Analysis",
+    "elapsed_ms": 696.46,
+    "row_count": 25,
+    "results": [
+      {
+        "total_orders": 37052,
+        "weekend_orders": 10861,
+        "weekday_orders": 26191,
+        "weekend_pct": 29.31,
+        "year": 2024,
+        "month": 2,
+        "total_revenue": 14902321.46,
+        "total_profit": 5952099.72,
+        "avg_order_value": 402.2
+      },
+      {
+        "total_orders": 42716,
+        "weekend_orders": 13830,
+        "weekday_orders": 28886,
+        "weekend_pct": 32.38,
+        "year": 2024,
+        "month": 3,
+        "total_revenue": 17139579.61,
+        "total_profit": 6843738.77,
+        "avg_order_value": 401.24
+      },
+      {
+        "total_orders": 41415,
+        "weekend_orders": 11051,
+        "weekday_orders": 30364,
+        "weekend_pct": 26.68,
+        "year": 2024,
+        "month": 4,
+        "total_revenue": 16743680.47,
+        "total_profit": 6688333.57,
+        "avg_order_value": 404.29
+      },
+      {
+        "total_orders": 42697,
+        "weekend_orders": 10974,
+        "weekday_orders": 31723,
+        "weekend_pct": 25.7,
+        "year": 2024,
+        "month": 5,
+        "total_revenue": 17203051.2,
+        "total_profit": 6869363.5,
+        "avg_order_value": 402.91
+      },
+      {
+        "total_orders": 40756,
+        "weekend_orders": 13484,
+        "weekday_orders": 27272,
+        "weekend_pct": 33.08,
+        "year": 2024,
+        "month": 6,
+        "total_revenue": 16440525.74,
+        "total_profit": 6545790.74,
+        "avg_order_value": 403.39
+      },
+      {
+        "total_orders": 42255,
+        "weekend_orders": 10940,
+        "weekday_orders": 31315,
+        "weekend_pct": 25.89,
+        "year": 2024,
+        "month": 7,
+        "total_revenue": 17126328.29,
+        "total_profit": 6838993.45,
+        "avg_order_value": 405.31
+      },
+      {
+        "total_orders": 42241,
+        "weekend_orders": 12456,
+        "weekday_orders": 29785,
+        "weekend_pct": 29.49,
+        "year": 2024,
+        "month": 8,
+        "total_revenue": 17110666.73,
+        "total_profit": 6817602.89,
+        "avg_order_value": 405.07
+      },
+      {
+        "total_orders": 41035,
+        "weekend_orders": 12317,
+        "weekday_orders": 28718,
+        "weekend_pct": 30.02,
+        "year": 2024,
+        "month": 9,
+        "total_revenue": 16543616.19,
+        "total_profit": 6595456.54,
+        "avg_order_value": 403.16
+      },
+      {
+        "total_orders": 42245,
+        "weekend_orders": 10930,
+        "weekday_orders": 31315,
+        "weekend_pct": 25.87,
+        "year": 2024,
+        "month": 10,
+        "total_revenue": 17015130.5,
+        "total_profit": 6798343.14,
+        "avg_order_value": 402.77
+      },
+      {
+        "total_orders": 40800,
+        "weekend_orders": 12258,
+        "weekday_orders": 28542,
+        "weekend_pct": 30.04,
+        "year": 2024,
+        "month": 11,
+        "total_revenue": 16406544.24,
+        "total_profit": 6550731.72,
+        "avg_order_value": 402.12
+      },
+      {
+        "total_orders": 42037,
+        "weekend_orders": 12229,
+        "weekday_orders": 29808,
+        "weekend_pct": 29.09,
+        "year": 2024,
+        "month": 12,
+        "total_revenue": 16868733.5,
+        "total_profit": 6740121.12,
+        "avg_order_value": 401.28
+      },
+      {
+        "total_orders": 42536,
+        "weekend_orders": 10856,
+        "weekday_orders": 31680,
+        "weekend_pct": 25.52,
+        "year": 2025,
+        "month": 1,
+        "total_revenue": 17173772.94,
+        "total_profit": 6853496.27,
+        "avg_order_value": 403.75
+      },
+      {
+        "total_orders": 38349,
+        "weekend_orders": 10944,
+        "weekday_orders": 27405,
+        "weekend_pct": 28.54,
+        "year": 2025,
+        "month": 2,
+        "total_revenue": 15560048.44,
+        "total_profit": 6213416.51,
+        "avg_order_value": 405.75
+      },
+      {
+        "total_orders": 42363,
+        "weekend_orders": 13703,
+        "weekday_orders": 28660,
+        "weekend_pct": 32.35,
+        "year": 2025,
+        "month": 3,
+        "total_revenue": 17046715.13,
+        "total_profit": 6790758.23,
+        "avg_order_value": 402.4
+      },
+      {
+        "total_orders": 41021,
+        "weekend_orders": 10850,
+        "weekday_orders": 30171,
+        "weekend_pct": 26.45,
+        "year": 2025,
+        "month": 4,
+        "total_revenue": 16599958.9,
+        "total_profit": 6628786.56,
+        "avg_order_value": 404.67
+      },
+      {
+        "total_orders": 42403,
+        "weekend_orders": 12309,
+        "weekday_orders": 30094,
+        "weekend_pct": 29.03,
+        "year": 2025,
+        "month": 5,
+        "total_revenue": 17079878.45,
+        "total_profit": 6810100.63,
+        "avg_order_value": 402.8
+      },
+      {
+        "total_orders": 40943,
+        "weekend_orders": 12464,
+        "weekday_orders": 28479,
+        "weekend_pct": 30.44,
+        "year": 2025,
+        "month": 6,
+        "total_revenue": 16424721.19,
+        "total_profit": 6548606.05,
+        "avg_order_value": 401.16
+      },
+      {
+        "total_orders": 42774,
+        "weekend_orders": 11038,
+        "weekday_orders": 31736,
+        "weekend_pct": 25.81,
+        "year": 2025,
+        "month": 7,
+        "total_revenue": 17213160.49,
+        "total_profit": 6872402.51,
+        "avg_order_value": 402.42
+      },
+      {
+        "total_orders": 42558,
+        "weekend_orders": 13740,
+        "weekday_orders": 28818,
+        "weekend_pct": 32.29,
+        "year": 2025,
+        "month": 8,
+        "total_revenue": 17131879.82,
+        "total_profit": 6822382.44,
+        "avg_order_value": 402.55
+      },
+      {
+        "total_orders": 40970,
+        "weekend_orders": 10893,
+        "weekday_orders": 30077,
+        "weekend_pct": 26.59,
+        "year": 2025,
+        "month": 9,
+        "total_revenue": 16483631.16,
+        "total_profit": 6594268.04,
+        "avg_order_value": 402.33
+      },
+      {
+        "total_orders": 42603,
+        "weekend_orders": 10916,
+        "weekday_orders": 31687,
+        "weekend_pct": 25.62,
+        "year": 2025,
+        "month": 10,
+        "total_revenue": 17237914.96,
+        "total_profit": 6877609.8,
+        "avg_order_value": 404.62
+      },
+      {
+        "total_orders": 40931,
+        "weekend_orders": 13546,
+        "weekday_orders": 27385,
+        "weekend_pct": 33.09,
+        "year": 2025,
+        "month": 11,
+        "total_revenue": 16462436.11,
+        "total_profit": 6555926.42,
+        "avg_order_value": 402.2
+      },
+      {
+        "total_orders": 42575,
+        "weekend_orders": 10836,
+        "weekday_orders": 31739,
+        "weekend_pct": 25.45,
+        "year": 2025,
+        "month": 12,
+        "total_revenue": 17199521.36,
+        "total_profit": 6883749.21,
+        "avg_order_value": 403.98
+      },
+      {
+        "total_orders": 42564,
+        "weekend_orders": 12290,
+        "weekday_orders": 30274,
+        "weekend_pct": 28.87,
+        "year": 2026,
+        "month": 1,
+        "total_revenue": 17236381.33,
+        "total_profit": 6877851.01,
+        "avg_order_value": 404.95
+      },
+      {
+        "total_orders": 2284,
+        "weekend_orders": 1387,
+        "weekday_orders": 897,
+        "weekend_pct": 60.73,
+        "year": 2026,
+        "month": 2,
+        "total_revenue": 935658.79,
+        "total_profit": 376884.04,
+        "avg_order_value": 409.66
+      }
+    ]
+  },
+  "Q4": {
+    "name": "Payment Method Revenue Analysis",
+    "elapsed_ms": 805.61,
+    "row_count": 5,
+    "results": [
+      {
+        "total_orders": 200805,
+        "paid_count": 180853,
+        "pending_count": 9863,
+        "success_rate": 90.06,
+        "payment_method": "Debit Card",
+        "total_revenue": 81065167.31,
+        "avg_order_value": 403.7,
+        "avg_discount": 8.49,
+        "total_profit": 32356712.46
+      },
+      {
+        "total_orders": 200213,
+        "paid_count": 180162,
+        "pending_count": 10092,
+        "success_rate": 89.99,
+        "payment_method": "Bank Transfer",
+        "total_revenue": 80815702.7,
+        "avg_order_value": 403.65,
+        "avg_discount": 8.5,
+        "total_profit": 32250553.24
+      },
+      {
+        "total_orders": 199881,
+        "paid_count": 179845,
+        "pending_count": 10074,
+        "success_rate": 89.98,
+        "payment_method": "PayPal",
+        "total_revenue": 80595127.96,
+        "avg_order_value": 403.22,
+        "avg_discount": 8.51,
+        "total_profit": 32146881.92
+      },
+      {
+        "total_orders": 199410,
+        "paid_count": 179544,
+        "pending_count": 9878,
+        "success_rate": 90.04,
+        "payment_method": "Credit Card",
+        "total_revenue": 80414289.74,
+        "avg_order_value": 403.26,
+        "avg_discount": 8.48,
+        "total_profit": 32119889.63
+      },
+      {
+        "total_orders": 199814,
+        "paid_count": 179742,
+        "pending_count": 10098,
+        "success_rate": 89.95,
+        "payment_method": "Apple Pay",
+        "total_revenue": 80395569.29,
+        "avg_order_value": 402.35,
+        "avg_discount": 8.52,
+        "total_profit": 32072775.63
+      }
+    ]
+  }
+}
